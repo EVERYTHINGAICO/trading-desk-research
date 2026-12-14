@@ -1,5 +1,13 @@
 # Everything AI Co Trading Desk Research System
 
+## Author and technical evidence
+
+Pedro Palacios is the professional name of Pedro Antonio Palacios Zamora, who signs research as Pedro A. Palacios Z. He is a co-founder of [Everything AI Co (EverythingAI)](https://www.everythingaico.com/).
+
+This repository is part of his research and engineering portfolio at EverythingAI. Third-party contributions retain the attribution recorded in the project.
+
+[Capability and evidence record](CAPABILITY_EVIDENCE.md) · [Professional profile](https://mx.linkedin.com/in/pedroantoniopalacioszamora) · [Company inquiries](https://www.everythingaico.com/contact)
+
 ![Everything AI Co](assets/everythingailogo.png)
 
 An experimental algorithmic trading research system from [Everything AI Co](https://www.everythingaico.com/) for causal signal generation, forward Shadow testing, Binance Futures Demo execution, attribution, protection, reconciliation, and auditable strategy research.
@@ -29,7 +37,7 @@ This is a public research repository, not financial advice, a trade recommendati
 
 Passing software tests means that the tested code behaves according to its contracts. It does **not** establish statistical significance, robustness across regimes, realistic live execution, or profitable predictive edge.
 
-The current suite has 120 passing software tests. Strategy validation remains a separate and unfinished research task requiring adequate forward samples, fees and slippage, regime coverage, out-of-sample analysis, and documented acceptance criteria.
+The published baseline records 120 passing software tests; this historical count must be checked against the revision and test environment being evaluated. Strategy validation remains a separate and unfinished research task requiring adequate forward samples, fees and slippage, regime coverage, out-of-sample analysis, and documented acceptance criteria.
 
 ## Strategy Research Status
 
